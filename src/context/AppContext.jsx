@@ -54,8 +54,8 @@ export function AppProvider({ children }) {
 
   useEffect(() => {
     localStorage.setItem('portfolio-theme', themeMode);
-    document.body.classList.toggle('dark', themeMode === 'dark');
-    document.body.classList.toggle('light', themeMode === 'light');
+    document.body.classList.remove('light', 'dark');
+    document.body.classList.add(themeMode);
   }, [themeMode]);
 
   useEffect(() => {

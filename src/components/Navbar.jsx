@@ -42,7 +42,7 @@ export default function Navbar() {
         type="button"
         onClick={() => setThemeMode(themeMode === 'light' ? 'dark' : 'light')}
       >
-        {themeMode === 'light' ? 'Dark' : 'Light'} Mode
+        Switch to {themeMode === 'light' ? 'dark' : 'light'} mode
       </button>
     </header>
   );
